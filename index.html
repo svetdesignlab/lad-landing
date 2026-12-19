@@ -1,0 +1,213 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101317">
+  <meta name="description" content="Лад — спокойный и понятный способ управлять личными финансами.">
+  <title>Лад — деньги в порядке</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .goal-amount {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      column-gap: 10px;
+    }
+
+    .goal-amount small,
+    .goal-amount span {
+      display: inline-block;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Лад — на главную">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>лад<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#benefits">Возможности</a>
+      <a href="#how">Как это работает</a>
+      <a href="#safety">Безопасность</a>
+      <a href="#questions">Вопросы</a>
+    </nav>
+    <a class="header-link" href="#start">Попробовать <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ЛИЧНЫЕ ФИНАНСЫ БЕЗ СУЕТЫ</div>
+        <h1>Деньги любят<br><em>ясность.</em></h1>
+        <p class="hero-text">Лад помогает видеть общую картину, планировать расходы и двигаться к своим целям — спокойно, в своём ритме.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#start">Начать с простого <span>↗</span></a>
+          <a class="text-link" href="#how">Посмотреть, как работает <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-check">✓</span> Понятно с первого дня. Никаких сложных таблиц.</div>
+      </div>
+
+      <div class="hero-visual" aria-label="Демонстрация интерфейса приложения Лад">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="floating-label label-top"><span class="tiny-dot"></span> Всё под контролем</div>
+        <div class="phone">
+          <div class="phone-top"><span>9:41</span><span>● ● ●</span></div>
+          <div class="app-greeting">Добрый день,<br><strong>Александра</strong><span class="sun-icon">✳</span></div>
+          <div class="balance-card">
+            <div class="card-caption">МОЙ БАЛАНС <span>•••</span></div>
+            <div class="balance-value">128 450 <small>₽</small></div>
+            <div class="balance-change"><span>↗ 8,4%</span> за этот месяц</div>
+            <div class="balance-chart">
+              <svg viewBox="0 0 280 65" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 49 C18 46 22 30 40 36 S65 52 82 34 S108 22 126 31 S151 12 170 20 S193 42 211 25 S239 12 254 17 S270 7 280 5" fill="none" stroke="#d8f17b" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M0 49 C18 46 22 30 40 36 S65 52 82 34 S108 22 126 31 S151 12 170 20 S193 42 211 25 S239 12 254 17 S270 7 280 5 L280 65 L0 65Z" fill="url(#fade)"/>
+                <defs>
+                  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#d8f17b" stop-opacity=".2"/>
+                    <stop offset="1" stop-color="#d8f17b" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+          <div class="app-section-title"><strong>Расходы</strong><span>За неделю⌄</span></div>
+          <div class="expense-row"><span class="expense-icon food">↗</span><span class="expense-name">Продукты<small>Сегодня, 12:40</small></span><b>− 2 840 ₽</b></div>
+          <div class="expense-row"><span class="expense-icon home">⌂</span><span class="expense-name">Для дома<small>Вчера, 18:15</small></span><b>− 1 290 ₽</b></div>
+          <div class="expense-row"><span class="expense-icon ride">↗</span><span class="expense-name">Транспорт<small>Вчера, 09:20</small></span><b>− 640 ₽</b></div>
+          <div class="phone-bottom">
+            <span class="active-tab">◉<small>Обзор</small></span>
+            <span>▤<small>Планы</small></span>
+            <span>◷<small>История</small></span>
+            <span>⌘<small>Профиль</small></span>
+          </div>
+        </div>
+        <div class="floating-label label-bottom">
+          <span class="label-icon">↗</span>
+          <span><strong>Цель близко</strong><small>Отложено 64% суммы</small></span>
+          <div class="mini-progress"><i></i></div>
+        </div>
+        <div class="decor-star star-a">✳</div>
+        <div class="decor-star star-b">✳</div>
+      </div>
+      <div class="hero-bottomline"><span>ФИНАНСЫ, КОТОРЫЕ РАБОТАЮТ НА ВАС</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="benefits section-shell" id="benefits">
+      <div class="section-heading centered">
+        <div class="eyebrow"><span class="eyebrow-line"></span> МЕНЬШЕ ШУМА — БОЛЬШЕ СМЫСЛА</div>
+        <h2>Порядок начинается<br>с <em>понимания.</em></h2>
+        <p>Всё важное о ваших деньгах — в одном месте. Без перегруза, сложных терминов и чувства, что вы что-то упускаете.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card"><div class="benefit-icon">◒</div><span class="card-index">01</span><h3>Целая картина</h3><p>Доходы, расходы и остаток собраны в понятную картину. Вы видите не отдельные цифры, а то, как они связаны.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">↗</div><span class="card-index">02</span><h3>Планы с опорой</h3><p>Разделяйте большие цели на небольшие шаги и отмечайте прогресс. Даже крупная покупка становится ближе.</p></article>
+        <article class="benefit-card"><div class="benefit-icon">⌁</div><span class="card-index">03</span><h3>Спокойный контроль</h3><p>Замечайте привычки и изменения вовремя. Не ради экономии на всём, а ради решений, которые подходят вам.</p></article>
+      </div>
+    </section>
+
+    <section class="showcase" id="how">
+      <div class="section-shell showcase-inner">
+        <div class="section-heading">
+          <div class="eyebrow"><span class="eyebrow-line"></span> ПРОСТОЙ ПОДХОД</div>
+          <h2>Финансовая жизнь<br>в удобном <em>ритме.</em></h2>
+          <p>Лад не диктует правила. Он помогает увидеть возможности и выбрать свой следующий шаг.</p>
+        </div>
+        <div class="feature-row">
+          <div class="feature-copy">
+            <span class="feature-number">01 / ОБЗОР</span>
+            <h3>Понимайте,<br>что происходит<br>с вашими деньгами</h3>
+            <p>Главные показатели всегда перед глазами: сколько пришло, сколько ушло и какой запас у вас есть сейчас.</p>
+            <a class="text-link" href="#start">Разобраться за минуту <span>↗</span></a>
+          </div>
+          <div class="feature-art art-balance">
+            <div class="art-topline"><span>ВАШ ФИНАНСОВЫЙ РИТМ</span><span>ЭТОТ МЕСЯЦ</span></div>
+            <div class="art-total">84 320 ₽<small>Доступно сейчас</small></div>
+            <div class="bars">
+              <i style="height:34%"></i><i style="height:52%"></i><i style="height:42%"></i><i style="height:68%"></i><i style="height:57%"></i><i style="height:82%"></i><i style="height:72%"></i><i style="height:95%"></i><i style="height:78%"></i><i style="height:100%"></i><i style="height:86%"></i><i style="height:91%"></i>
+            </div>
+            <div class="bars-labels"><span>1 нед.</span><span>2 нед.</span><span>3 нед.</span><span>4 нед.</span></div>
+            <div class="art-foot"><span>Поступления</span><strong>+ 42 600 ₽</strong><span>Расходы</span><strong>− 18 280 ₽</strong></div>
+            <div class="art-sticker">Всё складывается</div>
+          </div>
+        </div>
+        <div class="feature-row reverse">
+          <div class="feature-copy">
+            <span class="feature-number">02 / ЦЕЛИ</span>
+            <h3>Большие планы<br>состоят из<br>маленьких шагов</h3>
+            <p>Создайте цель, задайте комфортный темп и наблюдайте, как постепенно приближаетесь к желаемому.</p>
+            <a class="text-link" href="#start">Поставить свою цель <span>↗</span></a>
+          </div>
+          <div class="feature-art art-goal">
+            <div class="goal-head"><span>МОЯ ЦЕЛЬ</span><span class="goal-status">В ПРОЦЕССЕ</span></div>
+            <div class="goal-title">Путешествие<br>к морю <span>✳</span></div>
+            <div class="goal-amount">
+              <strong>96 000 <small>₽</small></strong>
+              <span>из 150 000 ₽</span>
+            </div>
+            <div class="goal-track"><i></i></div>
+            <div class="goal-meta"><span>64% уже накоплено</span><span>Осталось 54 000 ₽</span></div>
+            <div class="goal-bottom"><div class="goal-avatar">А</div><span>Ваш план на каждый месяц</span><strong>+ 8 000 ₽</strong></div>
+            <div class="goal-spark">✳</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="safety section-shell" id="safety">
+      <div class="safety-panel">
+        <div class="safety-symbol">⌑</div>
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> ВАШИ ДАННЫЕ — ВАША ЗОНА</div>
+          <h2>Личное должно<br>оставаться <em>личным.</em></h2>
+          <p>Мы уделяем внимание защите информации и прозрачности работы сервиса. Никаких обещаний «волшебной доходности» — только понятные инструменты для ваших решений.</p>
+        </div>
+        <div class="safety-points">
+          <div><span>✓</span> Понятные настройки приватности</div>
+          <div><span>✓</span> Никаких скрытых условий</div>
+          <div><span>✓</span> Контроль над своими планами</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section-shell" id="start">
+      <div class="newsletter-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> НАЧНИТЕ СЕГОДНЯ</div>
+        <h2>Пусть с деньгами<br>будет <em>лад.</em></h2>
+        <p>Оставьте почту — расскажем о запуске и первыми покажем новые возможности.</p>
+        <form class="signup-form" id="signup-form">
+          <label class="visually-hidden" for="email">Ваш адрес электронной почты</label>
+          <input id="email" name="email" type="email" placeholder="Электронная почта" required>
+          <button type="submit" aria-label="Отправить заявку">→</button>
+        </form>
+        <div class="form-message" id="form-message" role="status">Никакого спама. Только новости о запуске.</div>
+      </div>
+      <div class="newsletter-decoration"><span>Л</span><i>✳</i><b>ясность<br>в каждом<br>решении</b></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><span class="brand-mark"><i></i><i></i><i></i></span><span>лад<span class="brand-dot">.</span></span></a>
+        <p>Спокойный взгляд<br>на личные финансы.</p>
+      </div>
+      <div class="footer-col"><strong>СЕРВИС</strong><a href="#benefits">Возможности</a><a href="#how">Как это работает</a><a href="#safety">Безопасность</a></div>
+      <div class="footer-col"><strong>ПОДДЕРЖКА</strong><a href="#questions">Частые вопросы</a><a href="mailto:hello@lad.example">Связаться с нами</a><a href="#start">Новости проекта</a></div>
+      <div class="footer-col"><strong>ИНФОРМАЦИЯ</strong><a href="#safety">Конфиденциальность</a><a href="#safety">Условия использования</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 ЛАД. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span><span>СОЗДАНО ДЛЯ ЯСНОСТИ</span><a href="#top">НАВЕРХ ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
